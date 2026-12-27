@@ -1,0 +1,4 @@
+Circuit,Conv_Wn_um,Conv_Wp_um,Conv_L_um,Conv_Power_uW,Conv_Delay_ps,Conv_PDP_fJ,Opt_Wn_um,Opt_Wp_um,Opt_L_um,Opt_Power_uW,Opt_Delay_ps,Opt_PDP_fJ,Power_Savings_pct,Delay_Overhead_pct,PDP_Reduction_pct,V_OH_V,V_OL_V,Status
+inverter,0.36,0.72,0.18,4.0799,172.43,0.7035,0.34,0.72,0.18,4.0672,175.64,0.7144,0.31,1.86,-1.55,1.8231,-0.0194,Optimized (Constraint Met)
+mux2to1,0.36,0.72,0.18,3.7966,250.82,0.9523,0.34,0.68,0.18,3.7082,259.13,0.9609,2.33,3.31,-0.91,1.82,-0.0077,Optimized (Constraint Met)
+full_adder,0.36,0.72,0.18,2.9611,696.56,2.0625,0.24,0.4,0.18,2.5649,719.56,1.8456,13.38,3.3,10.52,1.8037,-0.0065,Optimized (Constraint Met)

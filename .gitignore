@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# LTspice temporary / simulation outputs
+*.raw
+*.log
+*.net
+*.op.raw
+*.fft
+*.qraw
+
+# Office & OS temporary files
+~$*
+.DS_Store
+Thumbs.db
